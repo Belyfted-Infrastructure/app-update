@@ -1,6 +1,6 @@
 {
-"version": "8.1.2",
-"android_version" : "8.1.2",
+"version": "8.1.3",
+"android_version" : "8.1.3",
 "ios_version" : "8.1.1",
-"notes": ["Fix: General Settings Data Encryption", "Minor Fixes", "Major Improvements"]
+"notes": ["Fix: Push notification text display", "Locsl and Belyfyed Transfer coming soon", "Minor Fixes", "Major Improvements"]
 }
