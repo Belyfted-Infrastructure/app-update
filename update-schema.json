@@ -1,6 +1,6 @@
 {
 "version": "8.1.3",
 "android_version" : "8.1.3",
-"ios_version" : "8.1.1",
+"ios_version" : "8.1.3",
 "notes": ["Fix: Push notification text display", "Local and Belyfted Transfer coming soon", "Minor Fixes", "Major Improvements"]
 }
